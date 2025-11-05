@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gold Luxury Republic - Загрузка</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: transparent;
+      color: #ffd700;
+      font-family: 'Orbitron', sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+    }
+    .logo svg {
+      width: 150px;
+      height: 150px;
+      fill: #ffd700;
+      opacity: 0.9;
+      animation: spin 20s linear infinite;
+    }
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    h1 { font-size: 2em; letter-spacing: 2px; margin: 20px 0 10px; }
+    p { max-width: 600px; line-height: 1.5; font-size: 1em; opacity: 0.95; }
+    .loader { position: relative; width: 200px; height: 4px; background: rgba(255, 215, 0, 0.3); border-radius: 2px; margin-top: 40px; overflow: hidden; }
+    .loader::after { content: ''; position: absolute; top: 0; left: -50%; width: 50%; height: 100%; background: linear-gradient(90deg, transparent, #ffd700, transparent); animation: load 2s infinite; }
+    @keyframes load { 0% { left: -50%; } 50% { left: 100%; } 100% { left: -50%; } }
+  </style>
+</head>
+<body>
+  <div class="logo">
+    <svg viewBox="0 0 512 512">
+      <path d="M256 48C141 48 48 141 48 256s93 208 208 208 208-93 208-208S371 48 256 48zm0 32c97.2 0 176 78.8 176 176S353.2 432 256 432 80 353.2 80 256 158.8 80 256 80zm0 64a112 112 0 1 0 0 224 112 112 0 0 0 0-224z"/>
+    </svg>
+  </div>
+  <h1>Gold Luxury Republic</h1>
+  <p>
+    На сервере имеются подразделения: <b>91</b>, <b>СТ</b>, <b>21</b>, <b>Гвардия</b>.<br>
+    Вы можете подать заявку на <b>командира</b>, <b>администратора</b> или <b>ивентолога</b>.<br>
+    Мы всегда рады вам и вашей поддержке нашему серверу!<br>
+    <i>Играйте вместе с нами — вступай в Gold Luxury Republic!</i>
+  </p>
+  <div class="loader"></div>
+  <!-- Фоновая музыка (добавь файл scifi_ambient.mp3 рядом с index.html и раскомментируй ниже) -->
+  <!-- <audio autoplay loop volume="0.28">
+    <source src="scifi_ambient.mp3" type="audio/mpeg">
+  </audio> -->
+</body>
+</html>
